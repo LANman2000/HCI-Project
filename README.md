@@ -2,6 +2,15 @@
 
 An interactive interface for training and watching reinforcement-learning agents (Q-learning and SARSA) play Snake.
 
+## Quick start (no Python needed)
+Double-click SnakeAIControlPanel.exe.
+The first launch can take a few seconds. If Windows shows "Windows protected your PC",
+click "More info", then "Run anyway" (the program is unsigned, not harmful).
+
+## Run from source
+pip install -r requirements.txt
+python snake_app.py
+
 ## Run
     pip install -r requirements.txt
     python snake_app.py
